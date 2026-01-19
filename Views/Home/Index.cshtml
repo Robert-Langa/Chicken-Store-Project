@@ -1,0 +1,17 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+@* The Index.cshtml under the Home View will have a header where it has a banner image of a banner-chicken.png 
+showing my chicken store and a Welcome message with a link that can easily take you to where you can enter
+the product details. *@
+
+<div class="text-center">
+    <h1 class="display-4">Welcome to the Chicken Page</h1>
+    <p>To purchase a Chicken click the link <a asp-controller="Chicken" asp-action="Index">Chicken Store</a></p>
+</div>
+
+<div class="text-center bg-light">
+    <img src="~/images/banner-chicken.png" alt="Header Banner" class="img-fluid w-100"
+        style="max-height:800px; object-fit:cover;">
+</div>
